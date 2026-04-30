@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aujiss | Moonlit Universe</title>
+    <meta
+      name="description"
+      content="Aujiss - a dark cinematic universe of moonlight, solitude, and transformation."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700&family=Syne:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="fog-layer fog-1" aria-hidden="true"></div>
+    <div class="fog-layer fog-2" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top">AUJISS</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#music">Music</a>
+        <a href="#universe">Universe</a>
+        <a href="#merch">Merch</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Hero section">
+        <div class="starfield" aria-hidden="true"></div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-cover-frame"></div>
+          <div class="moon-glow"></div>
+          <div class="moon"></div>
+        </div>
+
+        <div class="hero-content reveal">
+          <p class="eyebrow">Moon. Night. Becoming.</p>
+          <h1>Aujiss</h1>
+          <p class="hero-subtitle">
+            A solitary sound drifting between shadow and light.
+          </p>
+          <div class="hero-actions">
+            <a href="#music" class="btn btn-primary">Enter The Sound</a>
+            <button id="ambientToggle" class="btn btn-ghost" type="button" aria-pressed="false">
+              Ambient On
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section reveal">
+        <div class="section-head">
+          <p class="eyebrow">About</p>
+          <h2>In the hush of midnight, a voice shifts shape.</h2>
+        </div>
+        <p class="section-copy">
+          Aujiss writes in moonlight and silence. Every song is a step through
+          forest fog, where solitude sharpens instinct and wounds turn to
+          silver. This universe is not explained. It is felt.
+        </p>
+      </section>
+
+      <section id="music" class="section reveal">
+        <div class="section-head">
+          <p class="eyebrow">Music</p>
+          <h2>EP: Lunar Echoes</h2>
+        </div>
+        <div class="music-grid">
+          <ol class="track-list">
+            <li><span>01</span> Howl in Blue</li>
+            <li><span>02</span> Nightskin</li>
+            <li><span>03</span> Half Moon Ritual</li>
+            <li><span>04</span> Glass Forest</li>
+            <li><span>05</span> Solitary Fire</li>
+            <li><span>06</span> Wolves Don't Pray</li>
+            <li><span>07</span> Tidal Shadow</li>
+            <li><span>08</span> Metamorph</li>
+            <li><span>09</span> Dawn in Ashes</li>
+          </ol>
+          <div class="stream-links">
+            <a href="#" class="platform">Spotify</a>
+            <a href="#" class="platform">Apple Music</a>
+            <a href="#" class="platform">YouTube Music</a>
+            <a href="#" class="platform">Bandcamp</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="universe" class="section reveal">
+        <div class="section-head">
+          <p class="eyebrow">Visual Universe</p>
+          <h2>Fragments from the night world.</h2>
+        </div>
+        <div class="gallery">
+          <article class="gallery-card moon-card"><span>Moon Archive</span></article>
+          <article class="gallery-card forest-card"><span>Black Forest</span></article>
+          <article class="gallery-card reflection-card"><span>Cold Reflection</span></article>
+          <article class="gallery-card mist-card"><span>Mist Corridor</span></article>
+          <article class="gallery-card wolf-card"><span>Wolf Signal</span></article>
+          <article class="gallery-card dawn-card"><span>After Midnight</span></article>
+        </div>
+      </section>
+
+      <section id="merch" class="section reveal">
+        <div class="section-head">
+          <p class="eyebrow">Merch</p>
+          <h2>Minimal pieces for the nocturnal uniform.</h2>
+        </div>
+        <div class="merch-grid">
+          <article class="product-card">
+            <h3>Moonline Hoodie</h3>
+            <p>Heavy cotton, deep charcoal, tonal embroidery.</p>
+            <span>$95</span>
+          </article>
+          <article class="product-card">
+            <h3>Long Night Coat</h3>
+            <p>Structured silhouette, matte black finish.</p>
+            <span>$220</span>
+          </article>
+          <article class="product-card">
+            <h3>Silver Fang Ring</h3>
+            <p>Brushed steel, minimal crest, limited run.</p>
+            <span>$65</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section reveal">
+        <div class="section-head">
+          <p class="eyebrow">Contact</p>
+          <h2>Step closer.</h2>
+        </div>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="YouTube">YouTube</a>
+          <a href="#" aria-label="TikTok">TikTok</a>
+          <a href="#" aria-label="Mail">Mail</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>AUJISS</p>
+      <p>© 2026 · Under the same moon.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
